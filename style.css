@@ -8,8 +8,6 @@ p{
     font-size: 18px;
 }
 
-
-
 /* COMMON SECTION STYLING */
 
 section {
@@ -23,10 +21,11 @@ section {
 section h2 {
     font-size: 40px;
     color: white;
+    font-weight: bold;
     text-align: left;
     margin-top: 0;
     margin-bottom: 35px;
-    text-shadow: 1px 1px 2px orange;
+    /*text-shadow: 1px 1px 2px orange;*/
 }
 
 /* ABOUT SECTION */
@@ -214,8 +213,8 @@ nav .main-title {
 }
 
 .project-title {
-    color: orange;
-    text-shadow: 1px 1px 2px white;
+    color: white;
+    /*text-shadow: 1px 1px 2px white;*/
     margin-top: 0;
 }
 
@@ -232,6 +231,10 @@ nav .main-title {
     padding: 20px;
     flex: 1;
     min-width: 250px;
+}
+
+.project-card p{
+    color: #cccccc;
 }
 
 .contact-section {
